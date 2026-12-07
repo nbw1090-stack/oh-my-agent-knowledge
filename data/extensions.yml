@@ -12,7 +12,7 @@
   company: Anthropic
   platform: [claude-code, claude-api]
   tags: [official, skill-md, reference]
-  stars: 199243
+  stars: 205357
   comment: Anthropic 官方 Agent Skills 仓库，SKILL.md 规范的标准参考实现
   added: 2026-11-23
 
@@ -21,7 +21,7 @@
   url: https://github.com/VoltAgent/awesome-agent-skills
   platform: [claude-code, codex, gemini-cli, cursor]
   tags: [collection, cross-platform, 1000plus]
-  stars: 37467
+  stars: 37879
   comment: 1000+ 跨平台 agent skills 合集（官方+社区），按场景分类
   added: 2026-11-23
 
@@ -38,7 +38,7 @@
   kind: skill
   url: https://github.com/ComposioHQ/awesome-claude-skills
   tags: [collection, claude]
-  stars: 80114
+  stars: 81172
   comment: Claude Skills 精选列表，附 skills 结构说明（文件夹 + SKILL.md + 可选脚本）
   added: 2026-11-23
 
@@ -68,7 +68,7 @@
   url: https://github.com/modelcontextprotocol/servers
   company: Anthropic
   tags: [official, reference, servers]
-  stars: 92183
+  stars: 92615
   comment: MCP 官方参考服务器集（文件系统/Git/搜索等），学习 server 实现的第一站
   added: 2026-11-23
 
@@ -76,7 +76,7 @@
   kind: mcp
   url: https://github.com/punkpeye/awesome-mcp-servers
   tags: [collection, directory]
-  stars: 98407
+  stars: 98903
   comment: 社区最大 MCP servers 精选列表，按类别组织
   added: 2026-11-23
 
@@ -103,7 +103,7 @@
   url: https://github.com/PatrickJS/awesome-cursorrules
   platform: [cursor]
   tags: [collection, mdc, project-rules]
-  stars: 41183
+  stars: 41214
   comment: Cursor rules 最全合集（.mdc Project Rules 时代的事实标准库）
   added: 2026-11-23
 
@@ -111,7 +111,7 @@
   kind: prompt
   url: https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools
   tags: [leaked, production, study-material, 100kplus]
-  stars: 144825
+  stars: 145070
   comment: 28+ 主流 AI 编码工具（Cursor/Claude Code/Windsurf 等）的真实 system prompt 合集，研究生产级 agent 指令设计的最佳素材
   added: 2026-11-23
 

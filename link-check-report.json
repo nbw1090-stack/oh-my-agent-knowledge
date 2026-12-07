@@ -1,0 +1,70 @@
+{
+  "checkedAt": "2026-12-07T12:50:02.567Z",
+  "total": 104,
+  "dead": [
+    {
+      "url": "https://newsroom.paypal-corp.com/",
+      "from": [
+        "data/events.yml#"
+      ],
+      "status": 403
+    },
+    {
+      "url": "https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interinteroperability/",
+      "from": [
+        "data/events.yml#"
+      ],
+      "status": 404
+    },
+    {
+      "url": "https://www.salesforce.com/news/stories/agentic-enterprise-index-insights-2026/",
+      "from": [
+        "data/events.yml#"
+      ],
+      "status": 500
+    },
+    {
+      "url": "https://github.com/mastra-io/mastra",
+      "from": [
+        "data/frameworks.yml#Mastra"
+      ],
+      "status": 404
+    },
+    {
+      "url": "https://github.com/langmanussdk/langmanus",
+      "from": [
+        "data/frameworks.yml#LangManus"
+      ],
+      "status": 404
+    },
+    {
+      "url": "https://github.com/zai-org/AutoGLM",
+      "from": [
+        "data/frameworks.yml#AutoGLM"
+      ],
+      "status": 404
+    },
+    {
+      "url": "https://blog.langchain.ai/",
+      "from": [
+        "data/sources.yml#LangChain Blog"
+      ],
+      "status": 0,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://zai-org.github.io/blog/",
+      "from": [
+        "data/sources.yml#智谱技术"
+      ],
+      "status": 404
+    },
+    {
+      "url": "https://api-docs.deepseek.com/news/",
+      "from": [
+        "data/sources.yml#DeepSeek"
+      ],
+      "status": 404
+    }
+  ]
+}

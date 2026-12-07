@@ -13,7 +13,7 @@
   category: 编排框架
   lang: [Python, JS/TS]
   tags: [production, graph, stateful, durable, hitl]
-  stars: 45302
+  stars: 45950
   comment: 图结构编排的事实标准，细粒度状态控制、持久化检查点、human-in-the-loop，生产复杂工作流首选
   added: 2026-11-23
 
@@ -22,7 +22,7 @@
   category: 应用框架
   lang: [Python, JS/TS]
   tags: [ecosystem, chains, rag]
-  stars: 149989
+  stars: 150468
   comment: 最大的 LLM 应用生态，组件最全；复杂 agent 场景建议直接用其上层 LangGraph
   added: 2026-11-23
 
@@ -31,7 +31,7 @@
   category: 编排框架
   lang: [Python]
   tags: [multi-agent, roles, easy-start]
-  stars: 61195
+  stars: 61601
   comment: 角色化多智能体编排，上手最快；适合「团队分工」隐喻的多 agent 协作场景
   added: 2026-11-23
 
@@ -41,7 +41,7 @@
   company: Microsoft
   lang: [.NET, Python]
   tags: [production, multi-agent, enterprise]
-  stars: 0
+  stars: 201
   comment: AutoGen 与 Semantic Kernel 的官方继任者，微软系企业落地主推
   added: 2026-11-23
 
@@ -52,7 +52,7 @@
   lang: [Python]
   status: superseded
   tags: [multi-agent, research]
-  stars: 61965
+  stars: 61970
   comment: 多智能体对话式协作开创者；已被 Microsoft Agent Framework 吸收，新项目不建议直接选用
   added: 2026-11-23
 
@@ -62,7 +62,7 @@
   company: OpenAI
   lang: [Python, JS/TS]
   tags: [lightweight, handoffs, guardrails, tracing]
-  stars: 30835
+  stars: 31077
   comment: Swarm 的继任者，极简抽象（agent/handoff/guardrail/session），深度绑定 OpenAI 生态与 tracing
   added: 2026-11-23
 
@@ -73,7 +73,7 @@
   lang: [Python]
   status: archived
   tags: [educational, multi-agent]
-  stars: 22156
+  stars: 22214
   comment: 多智能体 handoff 概念的教学级实现（官方定位 educational），已被 Agents SDK 取代
   added: 2026-11-23
 
@@ -83,7 +83,7 @@
   company: Microsoft
   lang: [.NET, Python, Java]
   tags: [enterprise, plugins, dotnet]
-  stars: 28794
+  stars: 28849
   comment: 微软老牌 SDK，企业 .NET 体系集成好；agent 能力正向 Agent Framework 迁移
   added: 2026-11-23
 
@@ -92,7 +92,7 @@
   category: 应用框架
   tags: [rag, events, data]
   lang: [Python, TS]
-  stars: 52990
+  stars: 53177
   comment: 数据/RAG 起家的框架，Workflows 提供事件驱动编排，检索密集型 agent 场景有优势
   added: 2026-11-23
 
@@ -102,7 +102,7 @@
   company: Google
   lang: [Python, Java]
   tags: [multi-agent, vertex, gemini]
-  stars: 22320
+  stars: 22582
   comment: Google 官方 Agent Development Kit，多 agent 分层设计与 Vertex AI/Gemini 深度集成
   added: 2026-11-23
 
@@ -111,7 +111,7 @@
   category: 轻量框架
   lang: [Python]
   tags: [type-safe, lightweight, pydantic]
-  stars: 21349
+  stars: 21574
   comment: 以 Pydantic 类型安全为核心的 agent 框架，输出结构化校验体验最好
   added: 2026-11-23
 
@@ -130,7 +130,7 @@
   company: Hugging Face
   lang: [Python]
   tags: [minimal, code-agent, open-source]
-  stars: 30499
+  stars: 30704
   comment: HF 出品的极简 agent 库，CodeAgent（直接写代码当 action）范式代表
   added: 2026-11-23
 
@@ -139,7 +139,7 @@
   category: 轻量框架
   lang: [Python]
   tags: [performance, multi-agent, memory]
-  stars: 43267
+  stars: 43418
   comment: 主打高性能低开销的多 agent 框架（原 PhiData）
   added: 2026-11-23
 
@@ -148,7 +148,7 @@
   category: 领域框架
   lang: [Python]
   tags: [browser, computer-use, automation]
-  stars: 121821
+  stars: 122949
   comment: 浏览器操作 agent 事实标准库，让 LLM 直接驱动真实浏览器完成任务
   added: 2026-11-23
 
@@ -160,7 +160,7 @@
   region: cn
   lang: [Python]
   tags: [multi-agent, sop, research]
-  stars: 71426
+  stars: 71580
   comment: 「软件公司 SOP」隐喻的多智能体框架，论文与工程双线影响大
   added: 2026-11-23
 
@@ -169,7 +169,7 @@
   category: 研究框架
   lang: [Python]
   tags: [multi-agent, research, society]
-  stars: 18053
+  stars: 18091
   comment: 角色扮演式多智能体交互研究框架，多智能体论文常用基座
   added: 2026-11-23
 
@@ -180,7 +180,7 @@
   region: cn
   lang: [Python]
   tags: [multi-agent, research, distributed]
-  stars: 36535
+  stars: 37278
   comment: 阿里开源的多智能体框架，消息驱动、分布式友好
   added: 2026-11-23
 
@@ -193,7 +193,7 @@
   region: cn
   lang: [Python]
   tags: [qwen, tools, rag, cn]
-  stars: 17281
+  stars: 17312
   comment: 通义官方 agent 框架，与 Qwen 模型工具调用能力协同最好
   added: 2026-11-23
 

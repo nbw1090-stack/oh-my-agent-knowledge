@@ -29,7 +29,7 @@
   url: https://github.com/google-gemini/gemini-cli
   company: Google
   tags: [cli, open-source, gemini]
-  stars: 109016
+  stars: 109729
   comment: Google 官方开源终端 agent，免费额度大，Gemini 生态入口
   added: 2026-11-23
 
@@ -45,7 +45,7 @@
   kind: coding-agent
   url: https://github.com/Aider-AI/aider
   tags: [cli, open-source, git]
-  stars: 50224
+  stars: 50387
   comment: 老牌开源终端结对编程 agent，git 工作流集成最丝滑
   added: 2026-11-23
 
@@ -53,7 +53,7 @@
   kind: coding-agent
   url: https://github.com/sst/opencode
   tags: [cli, tui, open-source, provider-agnostic]
-  stars: 228720
+  stars: 231543
   comment: 开源 TUI 编码 agent，模型/Provider 完全中立，可接任意后端
   added: 2026-11-23
 
@@ -71,7 +71,7 @@
   url: https://github.com/block/goose
   company: Block
   tags: [open-source, cli, mcp, desktop]
-  stars: 56891
+  stars: 57389
   comment: Block 开源的本地编码 agent，MCP 原生扩展
   added: 2026-11-23
 
@@ -79,7 +79,7 @@
   kind: coding-agent
   url: https://github.com/badlogic/pi-mono
   tags: [open-source, minimal, cli, tui]
-  stars: 123457
+  stars: 126022
   comment: 极简主义编码 agent（pi-mono），小而美的会话/扩展模型，适合魔改学习
   added: 2026-11-23
 
@@ -98,7 +98,7 @@
   url: https://github.com/langgenius/dify
   region: cn
   tags: [low-code, workflow, rag, self-host]
-  stars: 161733
+  stars: 162567
   comment: 开源 LLM 应用开发平台，可视化工作流 + 知识库，国内自托管最流行
   added: 2026-11-23
 
@@ -116,7 +116,7 @@
   kind: platform
   url: https://github.com/n8n-io/n8n
   tags: [automation, workflow, nodes, self-host]
-  stars: 211897
+  stars: 213361
   comment: 工作流自动化平台，AI agent 节点生态成熟，「自动化+agent」结合首选
   added: 2026-11-23
 
